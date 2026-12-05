@@ -1,0 +1,17 @@
+{
+    "name": "nocustpay/nocustpay-for-easy-digital-downloads",
+    "description": "Accept crypto payments in Easy Digital Downloads through NoCustPay.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "require": {
+        "php": ">=8.0",
+        "nocustpay/nocustpay-php": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {"NoCustPayEdd\\": "src/"}
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
